@@ -1,0 +1,6 @@
+node_modules
+.continuity/
+dist
+.env
+server/*.db
+server/*.db-*
